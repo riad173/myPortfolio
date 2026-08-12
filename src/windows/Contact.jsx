@@ -13,7 +13,7 @@ const Contact = () => {
     </div>
 
     <div className='p-5 space-y-5'>
-    <img src="/images/adrian.jpg" alt="riad" className='w-20 rounded-full' />
+    <img src="/images/riad.jpg" alt="riad" className='w-20 rounded-full' />
 
     <h3>Let's Connect</h3>
     <p>Got and idea? A bug to squash? or just wanna talk tech? I'm in.</p>

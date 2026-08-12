@@ -3,8 +3,8 @@ import { Draggable } from "gsap/Draggable"
 gsap.registerPlugin(Draggable)
 
 
-import { Navbar, Welcome, Dock } from "#components"
-import { Contact, Finder, Image, Resume, Safari, Terminal, Text } from "#windows"
+import { Navbar, Welcome, Dock, Home } from "#components"
+import { Contact, Finder, Image, Photos, Resume, Safari, Terminal, Text } from "#windows"
 
 const App = () => {
   return (
@@ -20,6 +20,10 @@ const App = () => {
       <Text/>
       <Image/>
       <Contact/>
+      <Photos/>
+
+      
+      <Home/>
     </main>
   )
 }

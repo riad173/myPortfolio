@@ -266,35 +266,75 @@ body {
     }
 
     .gallery {
-      @apply p-5;
+  @apply p-5 h-[700px] overflow-y-auto;
 
-      ul {
-        @apply grid grid-cols-5 grid-rows-5 gap-2.5;
+  /* Optional: hide scrollbar */
+  scrollbar-width: none;
 
-        li {
-          img {
-            @apply size-full object-cover rounded-lg;
-          }
+  &::-webkit-scrollbar {
+    display: none;
+  }
 
-          &:first-child {
-            @apply row-start-1 row-span-3 col-start-1 col-span-3;
-          }
+  ul {
+    @apply grid grid-cols-5 gap-2.5;
 
-          &:nth-child(2) {
-            @apply row-start-1 row-span-3 col-start-4 col-span-2;
-          }
+    li {
+      @apply min-h-[150px];
 
-          &:nth-child(3) {
-            @apply row-start-4 row-span-2 col-start-3 col-span-3;
-          }
+      img {
+        @apply size-full object-cover rounded-lg;
+      }
 
-          &:last-child {
-            @apply row-start-4 row-span-2 col-start-1 col-span-2;
-          }
-        }
+      &:nth-child(1) {
+        @apply col-span-3 row-span-3;
+      }
+
+      &:nth-child(2) {
+        @apply col-span-2 row-span-3;
+      }
+
+      &:nth-child(3) {
+        @apply col-span-3 row-span-2;
+      }
+
+      &:nth-child(4) {
+        @apply col-span-2 row-span-2;
       }
     }
   }
+}
+  }
+
+.resume-container {
+    height: calc(80vh - 50px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0 10px;
+}
+
+.resume-container .react-pdf__Page {
+    max-width: 100%;
+    margin: 0 auto 20px;
+}
+
+.resume-container .react-pdf__Page canvas {
+    width: 100% !important;
+    height: auto !important;
+}
+
+.photos-content {
+    display: flex;
+    width: 100%;
+    height: calc(100% - 50px);
+    min-height: 0;
+    overflow: hidden;
+}
+
+.sidebar {
+    flex-shrink: 0;
+}
+
+
 
   #resume {
     @apply w-fit h-fit absolute top-16 left-7/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;

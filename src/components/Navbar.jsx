@@ -10,13 +10,13 @@ const Navbar = () => {
     return (
         <nav>
             <div>
-                <img src="/images/logo.svg" alt="logo" />
-                <p className='font-bold' >Riad Mahamud</p>
+                <img src="/images/logo.svg" alt="logo" className='h-[18px]' />
+                <p className='font-bold text-[18px]' >Riad Mahamud</p>
 
                 <ul>
                     {navLinks.map(({ id, name, type }) => (
                         <li key={id} onClick={() => openWindow(type)}>
-                            <p>{name}</p>
+                            <p className='text-[16px] font-semibold'>{name}</p>
                         </li>
                     ))}
                 </ul>
