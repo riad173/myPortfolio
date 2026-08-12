@@ -11,6 +11,8 @@ export default defineConfig({
     tailwindcss(),
   ],
 
+  base: process.env.VITE_BASE_PATH || "/myPortfolio",
+
   resolve: {
     alias: {
       '#components': resolve(dirname(fileURLToPath(import.meta.url)), 'src/components'),
